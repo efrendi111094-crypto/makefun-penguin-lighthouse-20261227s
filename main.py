@@ -320,6 +320,10 @@ def extras(c):
 
 
 def main():
+    # Scene order matters: sky/sea first, then the lamp beams, then the
+    # sleepy boats and tower in front of them, and finally the penguin
+    # keeper on the gallery with his cocoa, cloth, and alarm clock --
+    # he is the hero, so he is painted last and stays crisp on top.
     c = Canvas()
     sky_and_sea(c)
     # beams behind the tower so the lamp itself stays crisp
